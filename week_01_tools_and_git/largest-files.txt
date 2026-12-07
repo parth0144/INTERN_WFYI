@@ -1,0 +1,4 @@
+8.0K	../git_practice/.DS_Store
+4.0K	../git_practice/greet.txt
+4.0K	../git_practice/base.txt
+4.0K	../git_practice/.gitignore
