@@ -13,3 +13,10 @@ def test_first_message_is_counted(tmp_path, capsys):
     analyse(str(f))
     output = capsys.readouterr().out
     assert "Total messages: 1" in output
+
+def test_empty_file_does_not_crash(tmp_path, capsys):
+    f = tmp_path / "empty.txt"
+    f.write_text("")
+    analyse(str(f))
+    output = capsys.readouterr().out
+    assert "No messages found" in output

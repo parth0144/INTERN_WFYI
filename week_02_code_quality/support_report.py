@@ -74,6 +74,10 @@ def analyse(path):
 
     total = billing + technical + account + other
 
+    if(total==0):
+        print("No messages found")
+        return
+
     print("=" * 40)
     print("SUPPORT MESSAGE REPORT")
     print("=" * 40)
