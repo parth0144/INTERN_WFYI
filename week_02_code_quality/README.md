@@ -16,6 +16,6 @@ python3 support_report.py messages.txt
 ## Test
 pytest -v
 
-## Before and after
-- Before: <b81e2f2> original messy script
-- After: <c6076b2> refactored version
+## Before and after refactor
+- Before: b81e2f2 original messy script
+- After: c6076b2 refactored version
