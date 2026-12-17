@@ -67,3 +67,5 @@ messages, `total` is 0, and dividing by zero raises an error.
 **Fix**
 Added a check: if `total == 0`, print "No messages found" and return before
 any division. The test now passes. 
+
+
