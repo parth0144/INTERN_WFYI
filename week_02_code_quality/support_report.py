@@ -55,6 +55,7 @@ def analyse(path):
 
         # account check
         text = line.strip()
+        text=text.lower()
         text = text.replace(",", "").replace(".", "").replace("!", "").replace("?", "")
         if "password" in text or "login" in text or "username" in text or "locked" in text:
             account = account + 1
