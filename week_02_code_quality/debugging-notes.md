@@ -69,6 +69,3 @@ Added a check: if `total == 0`, print "No messages found" and return before
 any division. The test now passes. 
 
 
-## Before and after refactor
-- Before: b81e2f2 original messy script
-- After: c6076b2 refactored version
