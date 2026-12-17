@@ -6,3 +6,10 @@ def test_uppercase_account_message(tmp_path, capsys):
     analyse(str(f))
     output = capsys.readouterr().out
     assert "Account: 1" in output
+
+def test_first_message_is_counted(tmp_path, capsys):
+    f = tmp_path / "msgs.txt"
+    f.write_text("The app shows an error\n")
+    analyse(str(f))
+    output = capsys.readouterr().out
+    assert "Total messages: 1" in output

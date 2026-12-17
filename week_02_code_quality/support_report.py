@@ -26,7 +26,7 @@ def analyse(path):
     account_msgs = []
     other_msgs = []
 
-    for i in range(1, len(lines)):
+    for i in range(0, len(lines)):
         line = lines[i]
 
         # billing check
